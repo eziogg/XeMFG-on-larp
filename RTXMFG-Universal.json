@@ -1,0 +1,22 @@
+{
+    "followGame":  false,
+    "mode":  "fixed",
+    "multiplier":  6,
+    "dynamicTargetFrameRate":  0,
+    "dlssgPreset":  0,
+    "dlssgDefaults":  1,
+    "vsyncMode":  0,
+    "reflexFrameLimitFps":  120,
+    "generatedOnlyDebug":  false,
+    "intervalLogging":  true,
+    "version":  13,
+    "xemfgStandalone":  1,
+    "xemfgFrames":  6,
+    "xemfgDynamic":  0,
+    "xemfgTargetFps":  0,
+    "xemfgRounding":  1,
+    "xemfgAllow1x":  1,
+    "xemfgTargetAsCap":  0,
+    "latencyPacing":  1,
+    "optiScalerUi":  "rtxmfg"
+}
